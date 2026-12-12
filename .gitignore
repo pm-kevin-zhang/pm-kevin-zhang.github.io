@@ -1,0 +1,6 @@
+dist/
+previews/
+node_modules/
+.DS_Store
+CONTENT_CHECKLIST.md
+/.github/workflows/deploy.yml

@@ -1,0 +1,1 @@
+{"name":"jinyi-academic-homepage","private":true,"scripts":{"build":"node build.mjs"}}
